@@ -2,7 +2,7 @@
 
 All notable changes to the BestCraft addon are documented in this file.
 
-## [Unreleased]
+## [1.0.3] - 2026-12-01
 
 ### Changed
 - Supports World of Warcraft 12.1.7: the TOC Interface is now 120107.
